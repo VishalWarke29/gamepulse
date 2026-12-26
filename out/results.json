@@ -1,0 +1,31 @@
+{
+ "players": 200000,
+ "events": 339922,
+ "duplicate_events_removed": 3366,
+ "srm_p_value": 0.632,
+ "d1_control": 0.4053,
+ "d1_new": 0.4255,
+ "d1_lift_points": 2.02,
+ "d1_ci_points": [
+  1.59,
+  2.46
+ ],
+ "d1_p_value": 4.1e-20,
+ "true_d1_lift_points": 2.0,
+ "d1_ci_covers_truth": true,
+ "d7_control": 0.1807,
+ "d7_new": 0.1881,
+ "d7_lift_points": 0.74,
+ "d7_p_value": 2.2e-05,
+ "d30_control": 0.081,
+ "sessions_diff_raw": 0.11,
+ "sessions_diff_cuped": 0.1086,
+ "cuped_variance_cut_pct": 23.1,
+ "arpu_diff": -0.0017,
+ "arpu_ci": [
+  -0.0193,
+  0.0175
+ ],
+ "players_needed_per_arm_for_1pt_d1": 37977,
+ "sql_matches_player_table": true
+}
